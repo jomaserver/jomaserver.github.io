@@ -16,23 +16,31 @@
     "items": []
   },
   {
+    "listing": "/posts/Genômica/Inspector/index.html",
+    "items": []
+  },
+  {
     "listing": "/posts/Genômica/MitoHifi/index.html",
     "items": []
   },
   {
-    "listing": "/posts/Genômica/BlobToolsKit/index.html",
+    "listing": "/posts/Genômica/Helixer/index.html",
     "items": []
   },
   {
-    "listing": "/posts/Genômica/Miniprot/index.html",
+    "listing": "/posts/Genômica/Conclusão/index.html",
     "items": []
   },
   {
-    "listing": "/posts/Genômica/Merqury/index.html",
+    "listing": "/posts/Genômica/Tiberius/index.html",
     "items": []
   },
   {
-    "listing": "/posts/neurociencia/Bioinfo para neurociencia/index.html",
+    "listing": "/posts/Genômica/Repeat Masker/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/Genômica/Annevo/index.html",
     "items": []
   },
   {
@@ -40,7 +48,11 @@
     "items": []
   },
   {
-    "listing": "/posts/computacao/Inspector/index.html",
+    "listing": "/posts/computacao/Site NeuroTech/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/computacao/EVM/index.html",
     "items": []
   },
   {
@@ -52,70 +64,24 @@
     "items": []
   },
   {
-    "listing": "/posts/computacao/BlobToolsKit/index.html",
+    "listing": "/posts/computacao/Kitty/index.html",
     "items": []
   },
   {
-    "listing": "/posts/computacao/Hifiasm e Genomescope na montagem do genoma/doc1.html",
+    "listing": "/posts/computacao/Conclusão/index.html",
     "items": []
   },
   {
-    "listing": "/posts/computacao/Anotações Linux/index.html",
+    "listing": "/posts/computacao/Miniprot/index.html",
     "items": []
   },
   {
-    "listing": "/posts/biologia-molecular/Trabalho de TE/index.html",
+    "listing": "/posts/computacao/Extens__o para gerar PDF com normas ABNT/index.html",
     "items": []
   },
   {
-    "listing": "/posts/pibic/Grafo de String e desafios na montagem/index.html",
+    "listing": "/posts/computacao/Merqury/index.html",
     "items": []
-  },
-  {
-    "listing": "/posts/pibic/BlobToolsKit/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/pibic/Hifiasm e Genomescope na montagem do genoma/doc1.html",
-    "items": []
-  },
-  {
-    "listing": "/computacao.html",
-    "items": [
-      "/posts/computacao/Braker3/index.html",
-      "/posts/computacao/Annevo/index.html",
-      "/posts/computacao/Helixer/index.html",
-      "/posts/computacao/Tiberius/index.html",
-      "/posts/computacao/Miniprot/index.html",
-      "/posts/computacao/Merqury/index.html",
-      "/posts/computacao/Inspector/index.html",
-      "/posts/computacao/BlobToolsKit/index.html",
-      "/posts/computacao/Grafo de String e desafios na montagem/index.html",
-      "/posts/computacao/Hifiasm e Genomescope na montagem do genoma/doc1.html",
-      "/posts/computacao/Anotações Linux/index.html",
-      "/posts/computacao/Bioinfo para neurociencia/index.html",
-      "/posts/computacao/HiFiAdapterFilt and GenomeScope2/index.html",
-      "/posts/computacao/Site NeuroTech/index.html",
-      "/posts/computacao/THErmodynamicS Calculator/index.html",
-      "/posts/computacao/Guia de estudo LaTex/index.html",
-      "/posts/computacao/Extens__o para gerar PDF com normas ABNT/index.html",
-      "/posts/computacao/TEMA CSS/index.html",
-      "/posts/computacao/Kitty/index.html"
-    ]
-  },
-  {
-    "listing": "/estatistica.html",
-    "items": []
-  },
-  {
-    "listing": "/pibic.html",
-    "items": [
-      "/posts/pibic/BlobToolsKit/index.html",
-      "/posts/pibic/BUSCO/index.html",
-      "/posts/pibic/Grafo de String e desafios na montagem/index.html",
-      "/posts/pibic/Hifiasm e Genomescope na montagem do genoma/doc1.html",
-      "/posts/pibic/HiFiAdapterFilt and GenomeScope2/index.html"
-    ]
   },
   {
     "listing": "/genomic.html",
@@ -136,133 +102,6 @@
       "/posts/Genômica/Grafo de String e desafios na montagem/index.html",
       "/posts/Genômica/HiFiAdapterFilt and GenomeScope2/index.html"
     ]
-  },
-  {
-    "listing": "/neurociencia.html",
-    "items": [
-      "/posts/neurociencia/Bioinfo para neurociencia/index.html"
-    ]
-  },
-  {
-    "listing": "/biologia-molecular.html",
-    "items": [
-      "/posts/biologia-molecular/Trabalho de TE/index.html",
-      "/posts/biologia-molecular/Trabalho de microbio aplicada1/index.html"
-    ]
-  },
-  {
-    "listing": "/filosofia.html",
-    "items": [
-      "/posts/filosofia/Chants of Sennaar/index.html"
-    ]
-  },
-  {
-    "listing": "/posts/pibic/BUSCO/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/pibic/HiFiAdapterFilt and GenomeScope2/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/biologia-molecular/Trabalho de microbio aplicada1/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/Merqury/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/Extens__o para gerar PDF com normas ABNT/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/Miniprot/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/Kitty/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/HiFiAdapterFilt and GenomeScope2/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/TEMA CSS/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/Site NeuroTech/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/Grafo de String e desafios na montagem/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/filosofia/Chants of Sennaar/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/Genômica/Repeat Masker/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/Genômica/BUSCO/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/Genômica/HiFiAdapterFilt and GenomeScope2/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/Genômica/Inspector/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/linux/Anotações Linux/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/linux/Minhas primeiras experiencias com Linux/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/Genômica/Annevo/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/Genômica/Helixer/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/Genômica/Tiberius/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/Annevo/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/Helixer/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/Tiberius/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/Genômica/Braker/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/computacao/Braker3/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/Genômica/Braker3/index.html",
-    "items": []
   },
   {
     "listing": "/shell.html",
@@ -294,19 +133,83 @@
     ]
   },
   {
+    "listing": "/posts/computacao/Annevo/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/computacao/Anotações Linux/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/computacao/Hifiasm e Genomescope na montagem do genoma/doc1.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/computacao/Tiberius/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/computacao/BlobToolsKit/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/computacao/Helixer/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/computacao/HiFiAdapterFilt and GenomeScope2/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/computacao/TEMA CSS/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/computacao/Inspector/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/computacao/Braker3/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/computacao/Grafo de String e desafios na montagem/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/Genômica/Merqury/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/Genômica/Miniprot/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/Genômica/BUSCO/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/Genômica/BlobToolsKit/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/Genômica/HiFiAdapterFilt and GenomeScope2/index.html",
+    "items": []
+  },
+  {
     "listing": "/posts/Genômica/EVM/index.html",
     "items": []
   },
   {
-    "listing": "/posts/computacao/EVM/index.html",
+    "listing": "/posts/Genômica/Braker3/index.html",
     "items": []
   },
   {
-    "listing": "/posts/Genômica/Conclusão/index.html",
+    "listing": "/posts/linux/Anotações Linux/index.html",
     "items": []
   },
   {
-    "listing": "/posts/computacao/Conclusão/index.html",
+    "listing": "/posts/linux/Minhas primeiras experiencias com Linux/index.html",
     "items": []
   }
 ]
